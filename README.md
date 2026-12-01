@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Jishan31/leetcode/tree/master/0120-triangle) |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jishan31/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
 | [1514-path-with-maximum-probability](https://github.com/Jishan31/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Jishan31/leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Jishan31/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Jishan31/leetcode/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Jishan31/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Math
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Jishan31/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Jishan31/leetcode/tree/master/0048-rotate-image) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jishan31/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/Jishan31/leetcode/tree/master/1447-simplified-fractions) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Jishan31/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Jishan31/leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -65,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Jishan31/leetcode/tree/master/0011-container-with-most-water) |
+| [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Jishan31/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Jishan31/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Sorting
