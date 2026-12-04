@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Jishan31/leetcode/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Jishan31/leetcode/tree/master/0355-design-twitter) |
 | [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Jishan31/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Math
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Jishan31/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Jishan31/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0206-reverse-linked-list](https://github.com/Jishan31/leetcode/tree/master/0206-reverse-linked-list) |
+| [0355-design-twitter](https://github.com/Jishan31/leetcode/tree/master/0355-design-twitter) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Jishan31/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Recursion
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Jishan31/leetcode/tree/master/0355-design-twitter) |
 | [1514-path-with-maximum-probability](https://github.com/Jishan31/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Jishan31/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
@@ -221,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1514-path-with-maximum-probability](https://github.com/Jishan31/leetcode/tree/master/1514-path-with-maximum-probability) |
+## Design
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/Jishan31/leetcode/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->
