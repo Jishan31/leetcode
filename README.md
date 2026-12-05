@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Jishan31/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Jishan31/leetcode/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Jishan31/leetcode/tree/master/0067-add-binary) |
+| [0242-valid-anagram](https://github.com/Jishan31/leetcode/tree/master/0242-valid-anagram) |
 | [0551-student-attendance-record-i](https://github.com/Jishan31/leetcode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/Jishan31/leetcode/tree/master/1447-simplified-fractions) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Jishan31/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jishan31/leetcode/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Jishan31/leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Jishan31/leetcode/tree/master/0355-design-twitter) |
 | [0781-rabbits-in-forest](https://github.com/Jishan31/leetcode/tree/master/0781-rabbits-in-forest) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jishan31/leetcode/tree/master/0015-3sum) |
+| [0242-valid-anagram](https://github.com/Jishan31/leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Jishan31/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jishan31/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Jishan31/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
